@@ -1,3 +1,14 @@
+
+## Contributors
+
+- **Majd Lamouchi** – [GitHub](https://github.com/majdlamouchi)
+- **[Abdelmoughith Rouis]** – Project collaborator
+
+## Project Overview
+
+IASTAM 6.0 – Hybrid Routing for LEO Satellite Networks.
+
+A collaborative project involving dynamic satellite network simulation, routing optimization, and network resilience using Python and NetworkX.
 # Resilient LEO Satellite Network Routing
 **Team Viltrumite — IASTAM 6.0 Technical Challenge, Track 4 (Problem 8)**
 
